@@ -1,0 +1,21 @@
+
+# R artifacts and temporary files
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Rproj.user/
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+
+# IDE files
+.vscode/
+.idea/
+.Rstudio/
+
+# Logs
+*.log
